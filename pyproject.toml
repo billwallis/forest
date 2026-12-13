@@ -4,16 +4,16 @@ requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "python-template"
+name = "forest"
 version = "0.0.0"
 description = ""
 authors = [{name = "billwallis"}]
 maintainers = [{name = "billwallis"}]
 readme = "README.md"
-urls.Homepage = "https://github.com/billwallis/python-template"
-urls.Repository = "https://github.com/billwallis/python-template"
-urls.Issues = "https://github.com/billwallis/python-template/issues"
-urls.Documentation = "https://github.com/billwallis/python-template/blob/main/README.md"
+urls.Homepage = "https://github.com/billwallis/forest"
+urls.Repository = "https://github.com/billwallis/forest"
+urls.Issues = "https://github.com/billwallis/forest/issues"
+urls.Documentation = "https://github.com/billwallis/forest/blob/main/README.md"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
 requires-python = ">=3.13"
