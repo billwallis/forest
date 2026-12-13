@@ -5,8 +5,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "forest"
-version = "0.0.0"
-description = ""
+version = "0.0.1"
+description = "SQL syntax trees."
 authors = [{name = "billwallis"}]
 maintainers = [{name = "billwallis"}]
 readme = "README.md"
